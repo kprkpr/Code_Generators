@@ -1,0 +1,1 @@
+"""Grundig radio code generator."""
